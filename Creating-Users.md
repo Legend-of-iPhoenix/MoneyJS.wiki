@@ -21,3 +21,5 @@ The system argument is a JSON object with keys representing denominations and va
 }
 ```
 You can also specify `"USD"` as the currency system, and it will use the US dollar as the currency system.
+
+<coming soon: optional arguments>
